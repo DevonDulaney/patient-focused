@@ -1,0 +1,6 @@
+CLAUDE.md
+HANDOFF*
+.claude/
+*.bak
+Thumbs.db
+.DS_Store
