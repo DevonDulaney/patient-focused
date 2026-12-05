@@ -467,6 +467,7 @@ function sendReportLead(name,email,data,done){
   fd.append('_subject','New Impact Calculator Report: '+name);
   fd.append('_template','table');
   fd.append('_captcha','false');
+  if(window.pfAddSource)window.pfAddSource(fd);
   fetch('https://formsubmit.co/ajax/hello@im-patient-focused.com',{method:'POST',body:fd}).then(function(){done(true)}).catch(function(){done(false)});
 }
 </script>
